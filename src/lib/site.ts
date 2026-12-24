@@ -11,5 +11,5 @@ export const SITE_DESCRIPTION =
 /** Credits the developer until a company name is chosen; this is the one place to change it. */
 export const DEVELOPER = {
     name: 'Randy Díaz Ruiz',
-    url: 'https://portfolio-nu-sand-25.vercel.app',
+    url: 'https://randydiaz.techgridcr.com',
 } as const;
